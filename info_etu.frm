@@ -1,0 +1,16 @@
+TYPE=VIEW
+query=select `gestion_note`.`etudiant`.`Prenom` AS `prenom`,`gestion_note`.`etudiant`.`Nom` AS `nom` from `gestion_note`.`etudiant`
+md5=cc32db664b2cbef0ca8935b6878d747e
+updatable=1
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=2
+with_check_option=0
+timestamp=0001776836127549996
+create-version=2
+source=SELECT prenom, nom from etudiant
+client_cs_name=utf8mb4
+connection_cl_name=utf8mb4_unicode_ci
+view_body_utf8=select `gestion_note`.`etudiant`.`Prenom` AS `prenom`,`gestion_note`.`etudiant`.`Nom` AS `nom` from `gestion_note`.`etudiant`
+mariadb-version=100432

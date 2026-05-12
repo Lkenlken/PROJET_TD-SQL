@@ -1,0 +1,16 @@
+TYPE=VIEW
+query=select `bd_air_maroc`.`pilote`.`NUMPIL` AS `NUMPIL`,`bd_air_maroc`.`pilote`.`NOMPIL` AS `NOMPIL`,`bd_air_maroc`.`pilote`.`VILLE` AS `VILLE`,`bd_air_maroc`.`pilote`.`SALAIRE` AS `SALAIRE` from `bd_air_maroc`.`pilote` where `bd_air_maroc`.`pilote`.`SALAIRE` > 20000
+md5=cdf0aa60a5ff5f8b7a03f7354c585c64
+updatable=1
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=2
+with_check_option=0
+timestamp=0001777666385592754
+create-version=2
+source=SELECT * FROM PILOTE WHERE SALAIRE > 20000
+client_cs_name=utf8mb4
+connection_cl_name=utf8mb4_general_ci
+view_body_utf8=select `bd_air_maroc`.`pilote`.`NUMPIL` AS `NUMPIL`,`bd_air_maroc`.`pilote`.`NOMPIL` AS `NOMPIL`,`bd_air_maroc`.`pilote`.`VILLE` AS `VILLE`,`bd_air_maroc`.`pilote`.`SALAIRE` AS `SALAIRE` from `bd_air_maroc`.`pilote` where `bd_air_maroc`.`pilote`.`SALAIRE` > 20000
+mariadb-version=100432
